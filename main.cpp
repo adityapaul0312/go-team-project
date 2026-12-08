@@ -11,6 +11,10 @@ ll gcd(ll a, ll b){
 ll lcm(ll a, ll b){
     return (a*b)/ gcd(a,b);
 }
+
+ll minimum(ll a, ll b, ll c){
+    return min({a,b,c});
+}
 int main(){
     ios::sync_with_stdio(false);
     cin.tie(NULL);
