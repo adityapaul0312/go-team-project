@@ -1,6 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
-#define ll int
+#define ll int64_t
+
 ll gcd(ll a, ll b){
     if(a > b) return gcd(b,a);
 
@@ -13,6 +14,14 @@ ll lcm(ll a, ll b){
 }
 ll minimum(ll a, ll b, ll c){
     return min({a,b,c});
+}
+
+ll factorial(ll n){
+    ll ans = 1;
+    for(ll i = 1; i <= n; i++){
+        ans *= i;
+    }
+    return ans;
 }
 
 int main(){
