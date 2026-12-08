@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
-#define ll long long
+#define ll int
 ll gcd(ll a, ll b){
     if(a > b) return gcd(b,a);
 
