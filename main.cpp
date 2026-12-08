@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
-#define ll long long
+#define ll int64_t
 
 ll factorial(ll n){
     ll ans = 1;
