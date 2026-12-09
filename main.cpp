@@ -24,6 +24,33 @@ ll factorial(ll n){
     return ans;
 }
 
+vector<ll> build_spf(ll MAXN){ // this should be precomputed right..
+    vector<ll> spf(MAXN+1);
+    for(ll i = 1; i<=MAXN; i++){spf[i] = i;}
+
+    for(ll i = 2; i*i<=MAXN; i++){
+        if(spf[i] == i){    // its prime right
+            for(ll j = i*i; j <= MAXN ; j+= i){
+                if(spf[j] == j) spf[j] = i; 
+            }
+        }
+    }
+    return spf;
+}
+vector<ll> prime_factors(ll x, vector<ll> &spf){
+    // note: perform the build_spf first inside int_main and then pass that spf to prime_factorisation
+
+    vector<ll> factors;
+    while(x > 1){
+        ll p = spf[x];
+        while(x%p == 0){
+            x/=p;
+        }
+        factors.push_back(p);
+    }
+    return factors;
+}
+
 int main(){
     ios::sync_with_stdio(false);
     cin.tie(NULL);
