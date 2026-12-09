@@ -43,10 +43,8 @@ vector<ll> prime_factors(ll x, vector<ll> &spf){
     vector<ll> factors;
     while(x > 1){
         ll p = spf[x];
-        while(x%p == 0){
-            x/=p;
-        }
         factors.push_back(p);
+        x/=p;
     }
     return factors;
 }
